@@ -253,6 +253,10 @@ export default {
           return this.$t("language.de");
         case "vi":
           return this.$t("language.vi");
+        case "es":
+          return this.$t("language.es");
+        case "pt_BR":
+          return this.$t("language.pt_BR");
         default:
           return this.$t("language.zhCN");
       }
@@ -271,6 +275,10 @@ export default {
           return require("@/assets/xiaozhi-ai_de.png");
         case "vi":
           return require("@/assets/xiaozhi-ai_vi.png");
+        case "es":
+          return require("@/assets/xiaozhi-ai_en.png");
+        case "pt_BR":
+          return require("@/assets/xiaozhi-ai_en.png");
         default:
           return require("@/assets/xiaozhi-ai.png");
       }
@@ -301,6 +309,14 @@ export default {
             {
               label: this.$t("language.vi"),
               value: "vi",
+            },
+            {
+              label: this.$t("language.es"),
+              value: "es",
+            },
+            {
+              label: this.$t("language.pt_BR"),
+              value: "pt_BR",
             },
           ],
         },

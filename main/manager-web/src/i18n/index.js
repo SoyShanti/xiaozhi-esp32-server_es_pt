@@ -5,6 +5,8 @@ import zhTW from './zh_TW';
 import en from './en';
 import de from './de';
 import vi from './vi';
+import es from './es';
+import pt_BR from './pt_BR';
 
 Vue.use(VueI18n);
 
@@ -27,6 +29,12 @@ const getDefaultLanguage = () => {
   if (browserLang.indexOf('vi') === 0) {
     return 'vi';
   }
+  if (browserLang.indexOf('es') === 0) {
+    return 'es';
+  }
+  if (browserLang.indexOf('pt') === 0) {
+    return 'pt_BR';
+  }
   return 'en';
 };
 
@@ -38,7 +46,9 @@ const i18n = new VueI18n({
     'zh_TW': zhTW,
     'en': en,
     'de': de,
-    'vi': vi
+    'vi': vi,
+    'es': es,
+    'pt_BR': pt_BR
   }
 });
 
